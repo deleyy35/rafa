@@ -1,5 +1,5 @@
 const WHATSAPP = "5575997055021";
-const CHAVE_PIX = "danfonseca0907@gmail.com";
+const CHAVE_PIX = "75988031104";
 const PIX_TITULAR = "RAFAELA VIEIRA";
 const PIX_CIDADE = "CRUZ DAS ALMAS";
 
